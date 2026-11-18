@@ -1,5 +1,3 @@
-# Structure of a C Program
-
 ## Introduction
 The structure of a C program defines how a C program is organized. Every C program follows a basic structure.
 
